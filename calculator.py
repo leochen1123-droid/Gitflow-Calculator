@@ -14,7 +14,7 @@ def divide(a, b):
     return a / b
 
 
-print("Calculator v1.0.0")
+print("Calculator v1.1.0")
 print("1. Addition")
 print("2. Subtraction")
 print("3. Multiplication")

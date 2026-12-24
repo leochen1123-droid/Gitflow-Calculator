@@ -11,10 +11,12 @@ def multiply(a, b):
 
 
 def divide(a, b):
+    if b == 0:
+        return "錯誤：除數不能為零"
     return a / b
 
 
-print("Calculator v1.1.0")
+print("Calculator v1.1.1")
 print("1. Addition")
 print("2. Subtraction")
 print("3. Multiplication")

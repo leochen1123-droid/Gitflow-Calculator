@@ -1,0 +1,25 @@
+def add(a, b):
+    return a + b
+
+
+def subtract(a, b):
+    return a - b
+
+
+print("Calculator v1.0.0")
+print("1. Addition")
+print("2. Subtraction")
+
+choice = input("請選擇功能：")
+
+a = float(input("輸入第一個數字："))
+b = float(input("輸入第二個數字："))
+
+if choice == "1":
+    print("結果：", add(a, b))
+
+elif choice == "2":
+    print("結果：", subtract(a, b))
+
+else:
+    print("無效的選項")

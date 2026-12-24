@@ -10,10 +10,15 @@ def multiply(a, b):
     return a * b
 
 
+def divide(a, b):
+    return a / b
+
+
 print("Calculator v1.0.0")
 print("1. Addition")
 print("2. Subtraction")
 print("3. Multiplication")
+print("4. Division")
 
 choice = input("請選擇功能：")
 
@@ -28,6 +33,9 @@ elif choice == "2":
 
 elif choice == "3":
     print("結果：", multiply(a, b))
+
+elif choice == "4":
+    print("結果：", divide(a, b))
 
 else:
     print("無效的選項")
